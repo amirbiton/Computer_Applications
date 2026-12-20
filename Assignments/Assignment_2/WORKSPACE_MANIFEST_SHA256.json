@@ -1,0 +1,513 @@
+{
+  "project": "Stage2_COCO",
+  "created_utc": "2026-12-17T14:15:53.605783+00:00",
+  "file_count": 101,
+  "hash_algorithm": "SHA256",
+  "files": [
+    {
+      "path": "images/final/11527/broccoli_11527_final.png",
+      "size_bytes": 413870,
+      "sha256": "5481462008c2eb2fb18970ea881a32d5135192a30ab28f8cad4b8df48f8ed5d1"
+    },
+    {
+      "path": "images/final/223462/clock_223462_final.png",
+      "size_bytes": 439972,
+      "sha256": "8cf04cb95f5130a86ce90d93630e38351b78a525825a4919aa8860cd431c2b06"
+    },
+    {
+      "path": "images/final/291490/dog_291490_final.png",
+      "size_bytes": 446728,
+      "sha256": "5c69546bae7914f1c3c97e15899c198e2b4032d69a805298f5d262f2cfb36f82"
+    },
+    {
+      "path": "images/final/440810/cat_440810_final.png",
+      "size_bytes": 517736,
+      "sha256": "14ac54bd03d95bbe91f363266559fb1858209c2b608f728b8a7ec49407ba46d9"
+    },
+    {
+      "path": "images/final/474105/laptop_474105_final.png",
+      "size_bytes": 459502,
+      "sha256": "3c347e3cb7a53598b30d4775b1b7a94171e3c4f3df99837f141c4876f91939f5"
+    },
+    {
+      "path": "images/final/546829/backpack_546829_final.png",
+      "size_bytes": 689792,
+      "sha256": "039c494f6ca15588dfbc40e81660a09a379f3bf77e8cc859b90ee61390c0fec5"
+    },
+    {
+      "path": "images/final/94326/suitcase_94326_final.png",
+      "size_bytes": 403167,
+      "sha256": "53bf0a997c96b18465397ee867ac2652960910fa82efdf59504ac14bbb8160c2"
+    },
+    {
+      "path": "images/objects/11527/broccoli_11527_cutout_rgba_cropped.png",
+      "size_bytes": 1010444,
+      "sha256": "efdd9eeb5775fa5b4c78466b02e056e88dbeebf71c9f306d050ec6cfdff7100d"
+    },
+    {
+      "path": "images/objects/11527/broccoli_11527_cutout_rgba_full.png",
+      "size_bytes": 1034857,
+      "sha256": "e89848684c44d657c66c72de87a42ae77c213b4337f332f130210dbca17540c4"
+    },
+    {
+      "path": "images/objects/11527/broccoli_11527_v1.png",
+      "size_bytes": 1591824,
+      "sha256": "cf1190806b4161b818c46a4209c135108bc588a34c0e36a467b276de1eb60ad2"
+    },
+    {
+      "path": "images/objects/223462/clock_223462_cutout_rgba_cropped.png",
+      "size_bytes": 1318964,
+      "sha256": "4d642324dd64c661210e7b3ca8b09edba4feb79810db4b128341d724e4f94218"
+    },
+    {
+      "path": "images/objects/223462/clock_223462_cutout_rgba_full.png",
+      "size_bytes": 1338949,
+      "sha256": "430541caad92101e6513e6154ed5334d3404089b1084e2ff512e5aa507cbce89"
+    },
+    {
+      "path": "images/objects/223462/clock_223462_v1.png",
+      "size_bytes": 1504946,
+      "sha256": "3701ff777b1315ef415c9997d0ab2c0d8f4f098226c5fefef236935292323a05"
+    },
+    {
+      "path": "images/objects/291490/dog_291490_cutout_rgba_cropped.png",
+      "size_bytes": 1224198,
+      "sha256": "45c6c9cf345867e51d378ce39a2e05680ed6017d084df949cca55402ea223359"
+    },
+    {
+      "path": "images/objects/291490/dog_291490_cutout_rgba_full.png",
+      "size_bytes": 1240197,
+      "sha256": "d762f4685d7daf853455ba2c7d25be88a53e471dbaf4e8ab6a6a787ff7648271"
+    },
+    {
+      "path": "images/objects/291490/dog_291490_v1.png",
+      "size_bytes": 2227193,
+      "sha256": "f26eb27e3d83b2fb4a32af24de1981aa41a1ba8facf32e44660b5815f97dc080"
+    },
+    {
+      "path": "images/objects/440810/cat_440810_cutout_rgba_cropped.png",
+      "size_bytes": 1088559,
+      "sha256": "651b944602af44d3fed16c79c38c24487717f0ecd1793f7e4adb1f48e7450096"
+    },
+    {
+      "path": "images/objects/440810/cat_440810_cutout_rgba_full.png",
+      "size_bytes": 1122415,
+      "sha256": "85d13e1fe75ae1901e458f8430e475ef20b8331cf3648a1df409bcaf646e0508"
+    },
+    {
+      "path": "images/objects/440810/cat_440810_v1.png",
+      "size_bytes": 1856951,
+      "sha256": "8e41ec862a49af53577bb0bd7a185ecd56364eb36e03aea25be9a69431731cf5"
+    },
+    {
+      "path": "images/objects/474105/laptop_474105_cutout_rgba_cropped.png",
+      "size_bytes": 1403928,
+      "sha256": "fde73b5d372188b65963e5b6a9597611760567ad0530e08362c2b05e3126378a"
+    },
+    {
+      "path": "images/objects/474105/laptop_474105_cutout_rgba_full.png",
+      "size_bytes": 1412978,
+      "sha256": "4d9e59b919721f39e758a953f37f2f9de2be5db9cae4f3aaea5798c8e9dd9ba3"
+    },
+    {
+      "path": "images/objects/474105/laptop_474105_v1.png",
+      "size_bytes": 2006382,
+      "sha256": "9a87fb65ac561552011b1b40529b43bce4b40d496fb993735de4be29924571e2"
+    },
+    {
+      "path": "images/objects/546829/backpack_546829_cutout_rgba_cropped.png",
+      "size_bytes": 1340096,
+      "sha256": "3b5d1eb8b2c566607e6cd2cdb2f5367da2c502a8927e67e8990331f3e33835f5"
+    },
+    {
+      "path": "images/objects/546829/backpack_546829_cutout_rgba_full.png",
+      "size_bytes": 1375865,
+      "sha256": "e47c78adcb9d66eaf86ee4e6497d7b0a92d3a0dd6e30bcba4b572e3550cad782"
+    },
+    {
+      "path": "images/objects/546829/backpack_546829_v1.png",
+      "size_bytes": 2386676,
+      "sha256": "26a238b1a928330b10c27e24be60405676f6d7aa458585a42e6310120274bcaf"
+    },
+    {
+      "path": "images/objects/94326/suitcase_94326_cutout_rgba_cropped.png",
+      "size_bytes": 1033469,
+      "sha256": "6a643d069b613a067d2a8ca7269ea90129c3bd3789bb6190b7a9f3e89fb90d99"
+    },
+    {
+      "path": "images/objects/94326/suitcase_94326_cutout_rgba_full.png",
+      "size_bytes": 1083449,
+      "sha256": "911cf082a24d6e27fa9d25082f368fffff6671e65786afe125a30621eacda739"
+    },
+    {
+      "path": "images/objects/94326/suitcase_94326_v1.png",
+      "size_bytes": 2122214,
+      "sha256": "209c7f75578367508100d5e1ea7bfb8df40552e720830215e91f0d4d4502dfbe"
+    },
+    {
+      "path": "images/objects/94326/suitcase_94326_v1_20261214_084049.png",
+      "size_bytes": 2122214,
+      "sha256": "209c7f75578367508100d5e1ea7bfb8df40552e720830215e91f0d4d4502dfbe"
+    },
+    {
+      "path": "images/originals/11527/000000011527.jpg",
+      "size_bytes": 92123,
+      "sha256": "4c02c6984e83da42d76fd5773401f41ab44f3f580e1aa4d68088c75ebd4bd492"
+    },
+    {
+      "path": "images/originals/223462/000000223462.jpg",
+      "size_bytes": 157193,
+      "sha256": "e9cc4bb37df132d73017b34d0f1de88af929df7e9131fd93cb267fa623d978b6"
+    },
+    {
+      "path": "images/originals/291490/000000291490.jpg",
+      "size_bytes": 163256,
+      "sha256": "64ef671112dacfaec5345bb1ed3625909496c06776936528e197b91170cb90af"
+    },
+    {
+      "path": "images/originals/440810/000000440810.jpg",
+      "size_bytes": 103776,
+      "sha256": "8f3a3176580124ba5a706642705eb3097bf5de69fdcd8960b8163fa3e254febf"
+    },
+    {
+      "path": "images/originals/474105/000000474105.jpg",
+      "size_bytes": 92709,
+      "sha256": "fe3ff0c19a15a8acd0f7eef8cc2b031b77612d8f036b1f891de5b55d2b420c44"
+    },
+    {
+      "path": "images/originals/546829/000000546829.jpg",
+      "size_bytes": 167167,
+      "sha256": "777a4b64d474ba0dc0b2f7094dae7b894aa50a5f701e7fda781b45094d27c28f"
+    },
+    {
+      "path": "images/originals/94326/000000094326.jpg",
+      "size_bytes": 174543,
+      "sha256": "492ffd8a904c5f016947af4928607b8978c10d3d46dbf9231e394162c26f6263"
+    },
+    {
+      "path": "masks/11527/broccoli_11527_mask_binary.png",
+      "size_bytes": 7605,
+      "sha256": "952a88f82a9162703e52594fdc3b117b3d816a26a06857d281f28fba04dd9edf"
+    },
+    {
+      "path": "masks/223462/clock_223462_edit_mask.png",
+      "size_bytes": 704,
+      "sha256": "f90f5e9a6283dc7db62909ded4209efd7fb7dc079ef3c993595b7da936b2553b"
+    },
+    {
+      "path": "masks/223462/clock_223462_mask_binary.png",
+      "size_bytes": 8070,
+      "sha256": "c467d7630e1ce4d24bc33e33e143588893415c2ccacba8147e0ffa8cd83c2578"
+    },
+    {
+      "path": "masks/291490/dog_291490_mask_binary.png",
+      "size_bytes": 7508,
+      "sha256": "5f29619977821f64a630c0a33b3762f24db8572e1def114f9d4cd35c1be0cda9"
+    },
+    {
+      "path": "masks/440810/cat_440810_edit_mask.png",
+      "size_bytes": 967,
+      "sha256": "cfc217330b7cee577c277a8b613f58886cc16a6a491a77004e5fa2af22138247"
+    },
+    {
+      "path": "masks/440810/cat_440810_mask_binary.png",
+      "size_bytes": 6876,
+      "sha256": "53178926b7ef42032b4922ca0b3b2c58e9a19502ea9daa222f1f2f5b53d836c5"
+    },
+    {
+      "path": "masks/474105/laptop_474105_mask_binary.png",
+      "size_bytes": 6511,
+      "sha256": "b10b3c9afdc31fb99d18611fde0636d6c29b137ec5ec84fbbb084a647f2cfa20"
+    },
+    {
+      "path": "masks/546829/backpack_546829_mask_binary.png",
+      "size_bytes": 6392,
+      "sha256": "cff5f5aaef5847020a2f5265aa89a00db58624eaba4a973be34b2aa541e19cc6"
+    },
+    {
+      "path": "masks/94326/suitcase_94326_mask_binary.png",
+      "size_bytes": 5970,
+      "sha256": "05465c0c89fab0ef26cf510a0ea4868f066a950f3a3ea40be41aa618bb593f37"
+    },
+    {
+      "path": "notebooks/Copy of Stage2_COCO_Verification.ipynb",
+      "size_bytes": 50744057,
+      "sha256": "4a14257c03d58c647004adf6c6cc5a0bcd1bbaef9fd8ed793ccb4d48a71af533"
+    },
+    {
+      "path": "notebooks/Stage2_Backup_Manager.ipynb",
+      "size_bytes": 27162,
+      "sha256": "cadfcc791321c8684e936e5eab61553c82b4e2748bb846814650dd05d1829bde"
+    },
+    {
+      "path": "notebooks/Stage2_COCO_Verification.ipynb",
+      "size_bytes": 21062279,
+      "sha256": "02653f8bd35419adf0806a956776c60310987511b72b25163d78994b805605f1"
+    },
+    {
+      "path": "notebooks/Stage2_COCO_Working.ipynb",
+      "size_bytes": 50865651,
+      "sha256": "9da4501e8f34a9b864164fef5351fc167a628f84c8dbe5729de071ec616cb87a"
+    },
+    {
+      "path": "records/11527/composition_record_FINAL.json",
+      "size_bytes": 13329,
+      "sha256": "926a253af758c289f5c346f8707a256a8881ecfa96ee58bd081d5c0de1f0be46"
+    },
+    {
+      "path": "records/11527/composition_record_PROPOSAL.json",
+      "size_bytes": 8319,
+      "sha256": "bb3de5107d35cc83457fa6cf33bbc40bff3ea0c6fe410c8638e002f3aa979a36"
+    },
+    {
+      "path": "records/11527/object_record.json",
+      "size_bytes": 2529,
+      "sha256": "f270ae65e988f9aedccea681450211d003b518cc4e68eb9d931dc22f6ee6160a"
+    },
+    {
+      "path": "records/223462/composition_record_FINAL.json",
+      "size_bytes": 12518,
+      "sha256": "817e5a33adf1ce88ec45f9f0291d377f8ff6d78632f632626f7043e39fda3cc5"
+    },
+    {
+      "path": "records/223462/composition_record_FINAL_before_approval.json",
+      "size_bytes": 8384,
+      "sha256": "4759126b2f21c9d28afe7520eb7a980477d1628e554af8b5c7d7a70491e16f05"
+    },
+    {
+      "path": "records/223462/object_record.json",
+      "size_bytes": 2521,
+      "sha256": "79c9399addf2f4cb5169b0bc9aaf9f997c95d960eafba3cc89473b3449a38565"
+    },
+    {
+      "path": "records/291490/composition_record_FINAL.json",
+      "size_bytes": 6054,
+      "sha256": "1ff8788409d50c2fe80039b6ad5bdeed7d173377eec50f7a122e74ff98a74d59"
+    },
+    {
+      "path": "records/291490/composition_record_PROPOSAL.json",
+      "size_bytes": 4295,
+      "sha256": "06320ecf079b087690d5477ddaeec4d96483e2ec76b253f6939190406091e91c"
+    },
+    {
+      "path": "records/291490/object_record.json",
+      "size_bytes": 5557,
+      "sha256": "c4897ba0ecc87438ca4c8046276c575a2e0ea3b9b57eeb8a75b24cfbca6c86fc"
+    },
+    {
+      "path": "records/440810/composition_record_FINAL.json",
+      "size_bytes": 14506,
+      "sha256": "593c732a29e1cf3b1b473ee77490f0f1076ed2b6917d0a1c48537a80723ba92d"
+    },
+    {
+      "path": "records/440810/composition_record_FINAL_before_approval.json",
+      "size_bytes": 9217,
+      "sha256": "b1a5431c2c4d2e232554ac730e6527dc675d17b9e20573bdace7bece7046181d"
+    },
+    {
+      "path": "records/440810/object_record.json",
+      "size_bytes": 2559,
+      "sha256": "288bbc1f9601d1123e7cb6a874557fd4c8ae2c9c96dcea077b4b8d8d924a946d"
+    },
+    {
+      "path": "records/474105/composition_record_PROPOSAL.json",
+      "size_bytes": 9620,
+      "sha256": "800bc8cb97146c225d3b60d790bc9198eee6370a005cf9c3f9a801c5eda071e8"
+    },
+    {
+      "path": "records/474105/object_record.json",
+      "size_bytes": 2630,
+      "sha256": "f1858f1cd73e84be2a63447461e351fda995f2fc44e11f2835ecbcc901db57c8"
+    },
+    {
+      "path": "records/546829/composition_record_FINAL.json",
+      "size_bytes": 6041,
+      "sha256": "424f1183ad6d54f96bd6c6951bba3f9b914202bcb62b14adfa424b168e39ba16"
+    },
+    {
+      "path": "records/546829/composition_record_PROPOSAL.json",
+      "size_bytes": 4257,
+      "sha256": "d1cc83ede9967c7e16c57d1e5e67eabeaab6de728e581cddad967d7df15a55fd"
+    },
+    {
+      "path": "records/546829/object_record.json",
+      "size_bytes": 4124,
+      "sha256": "a31e86337a1e3b098f1247ae8e7df5abb7ab24ad8350227abac1f37d2fc50efb"
+    },
+    {
+      "path": "records/94326/composition_record_FINAL.json",
+      "size_bytes": 7328,
+      "sha256": "462308ba1ff46f967eeb866553155660d57a46f307e5c0dd3ec42d5536c1dc82"
+    },
+    {
+      "path": "records/94326/composition_record_PROPOSAL.json",
+      "size_bytes": 5500,
+      "sha256": "91fa0fe941cdc2fcfc12c701c93693993441678bd5cee5f285a4310d1ed2b9ac"
+    },
+    {
+      "path": "records/94326/object_record.json",
+      "size_bytes": 4144,
+      "sha256": "5666d53cab7f2660f3a6f0abaad7e44ee4106c75927ed67f5c2478f0c357fd13"
+    },
+    {
+      "path": "reports/11527/visual_review/composition_proposal/broccoli_11527_before_after_PROPOSAL.png",
+      "size_bytes": 522407,
+      "sha256": "064d9a122cd9134f9d7f7f1a382eff761747b60bb744f9389e538955698cacd7"
+    },
+    {
+      "path": "reports/11527/visual_review/composition_proposal/broccoli_11527_composite_PROPOSAL.png",
+      "size_bytes": 413870,
+      "sha256": "5481462008c2eb2fb18970ea881a32d5135192a30ab28f8cad4b8df48f8ed5d1"
+    },
+    {
+      "path": "reports/11527/visual_review/composition_proposal/broccoli_11527_edit_mask_PROPOSAL.png",
+      "size_bytes": 738,
+      "sha256": "788eb884fc95df0023a4da919924bfc70759d2cc643a234f74c194f168ab6e22"
+    },
+    {
+      "path": "reports/11527/visual_review/composition_proposal/broccoli_11527_placement_overlay_PROPOSAL.png",
+      "size_bytes": 1199706,
+      "sha256": "12f907ee506317c1e2614f05a29b8d4ce95b13b6dfca68608be887d7a5009a72"
+    },
+    {
+      "path": "reports/11527/visual_review/composition_proposal/broccoli_11527_removal_check_PROPOSAL.png",
+      "size_bytes": 382568,
+      "sha256": "cec0e61c650156d05e64f56fa8518ca3e0c0273a8ed52d452732cd5445399501"
+    },
+    {
+      "path": "reports/223462/visual_review/clock_223462_before_after.png",
+      "size_bytes": 751956,
+      "sha256": "66228d5bc660226a5945eaf626190ad3e60d057745a35c3795b81ffddf39cb84"
+    },
+    {
+      "path": "reports/223462/visual_review/clock_223462_edit_mask.png",
+      "size_bytes": 704,
+      "sha256": "f90f5e9a6283dc7db62909ded4209efd7fb7dc079ef3c993595b7da936b2553b"
+    },
+    {
+      "path": "reports/223462/visual_review/clock_223462_placement_overlay.png",
+      "size_bytes": 883055,
+      "sha256": "f12703a5aee61b4ae43c88f0f1a562cb8e09024d62a7b959bea4348a37bef731"
+    },
+    {
+      "path": "reports/223462/visual_review/clock_223462_removal_check.png",
+      "size_bytes": 246027,
+      "sha256": "b5295e3b2742b43eb8aec3ffb164121e6891ebf2b8d73a273059d20edae23221"
+    },
+    {
+      "path": "reports/291490/visual_review/composition_proposal/dog_291490_before_after_PROPOSAL.png",
+      "size_bytes": 769411,
+      "sha256": "90b10fd34a1233c3bbf6c328f53f8fa4bfd06715cde7fa5788d5c31410ac1a0d"
+    },
+    {
+      "path": "reports/291490/visual_review/composition_proposal/dog_291490_composite_PROPOSAL.png",
+      "size_bytes": 446728,
+      "sha256": "5c69546bae7914f1c3c97e15899c198e2b4032d69a805298f5d262f2cfb36f82"
+    },
+    {
+      "path": "reports/291490/visual_review/composition_proposal/dog_291490_edit_mask_PROPOSAL.png",
+      "size_bytes": 1000,
+      "sha256": "68eaabbe06689e38e2890d08ae6e45d590cafb1f4ecc5d5c68f2841c8c679060"
+    },
+    {
+      "path": "reports/291490/visual_review/composition_proposal/dog_291490_placement_overlay_PROPOSAL.png",
+      "size_bytes": 1412691,
+      "sha256": "f88024de16fb7ac5b20b71c829c464c76acef31d7b5c98fade5703c0788745f0"
+    },
+    {
+      "path": "reports/440810/visual_review/cat_440810_before_after.png",
+      "size_bytes": 1188792,
+      "sha256": "aa33ff2e8fcf31789f99dc42a437751d2f5d35e11085019d5482dfc9cff8a55f"
+    },
+    {
+      "path": "reports/440810/visual_review/cat_440810_edit_mask.png",
+      "size_bytes": 967,
+      "sha256": "cfc217330b7cee577c277a8b613f58886cc16a6a491a77004e5fa2af22138247"
+    },
+    {
+      "path": "reports/440810/visual_review/cat_440810_placement_overlay.png",
+      "size_bytes": 1030195,
+      "sha256": "3074650ebf99df17f79a8e80aa747114e56610b48a621d3141ea89fbfedd3161"
+    },
+    {
+      "path": "reports/440810/visual_review/cat_440810_removal_check.png",
+      "size_bytes": 501941,
+      "sha256": "e11115129efcf43ba83cfc43d75896e7f60e7ec7d9cca69909e81a6fa9a096df"
+    },
+    {
+      "path": "reports/474105/visual_review/composition_proposal/laptop_474105_before_after_PROPOSAL.png",
+      "size_bytes": 687465,
+      "sha256": "ec0afdf6487dee45e61ce11a3614277f1b4cc570c83c49c8e55c1374467d04ae"
+    },
+    {
+      "path": "reports/474105/visual_review/composition_proposal/laptop_474105_composite_PROPOSAL.png",
+      "size_bytes": 459502,
+      "sha256": "3c347e3cb7a53598b30d4775b1b7a94171e3c4f3df99837f141c4876f91939f5"
+    },
+    {
+      "path": "reports/474105/visual_review/composition_proposal/laptop_474105_edit_mask_PROPOSAL.png",
+      "size_bytes": 935,
+      "sha256": "07978a80dda21511dc95184e296671b07a382250b5fe8af209d33cbb4f99095b"
+    },
+    {
+      "path": "reports/474105/visual_review/composition_proposal/laptop_474105_placement_overlay_PROPOSAL.png",
+      "size_bytes": 1206582,
+      "sha256": "b8e03113b89896a3610b0e80954ca4dc2146adc11001fbdff6fe69e1ef98e185"
+    },
+    {
+      "path": "reports/474105/visual_review/composition_proposal/laptop_474105_removal_check_PROPOSAL.png",
+      "size_bytes": 340046,
+      "sha256": "3fec56153990e504fdd3605ca7041f371f7c80424f3dba15a036270dc10b5e08"
+    },
+    {
+      "path": "reports/546829/visual_review/composition_proposal/backpack_546829_before_after_PROPOSAL.png",
+      "size_bytes": 877458,
+      "sha256": "d412b00640f28761f404c350873bb2cad973b0f6aa415c4dbef8e73c0c09ce09"
+    },
+    {
+      "path": "reports/546829/visual_review/composition_proposal/backpack_546829_composite_PROPOSAL.png",
+      "size_bytes": 689792,
+      "sha256": "039c494f6ca15588dfbc40e81660a09a379f3bf77e8cc859b90ee61390c0fec5"
+    },
+    {
+      "path": "reports/546829/visual_review/composition_proposal/backpack_546829_edit_mask_PROPOSAL.png",
+      "size_bytes": 753,
+      "sha256": "bd50556996e0800b3a54920f9930a9ab70b0dadf4bf4c88254f2a59c91e2bdd4"
+    },
+    {
+      "path": "reports/546829/visual_review/composition_proposal/backpack_546829_placement_overlay_PROPOSAL.png",
+      "size_bytes": 1923768,
+      "sha256": "931f2ae68f5e6d346545f580ce27ad3b4208f46baa88a4ff4a419550472a1477"
+    },
+    {
+      "path": "reports/94326/visual_review/composition_proposal/suitcase_94326_before_after_PROPOSAL.png",
+      "size_bytes": 786206,
+      "sha256": "7138dcdf9dc79c5c0f5e3f6472893cc114106882b2db1cf6c55af5b834c810f6"
+    },
+    {
+      "path": "reports/94326/visual_review/composition_proposal/suitcase_94326_composite_PROPOSAL.png",
+      "size_bytes": 403167,
+      "sha256": "53bf0a997c96b18465397ee867ac2652960910fa82efdf59504ac14bbb8160c2"
+    },
+    {
+      "path": "reports/94326/visual_review/composition_proposal/suitcase_94326_edit_mask_PROPOSAL.png",
+      "size_bytes": 915,
+      "sha256": "ca0b06e959cba0ce8364c4567326ec0d982cc3d8f53643f0ce09f8320f33189e"
+    },
+    {
+      "path": "reports/94326/visual_review/composition_proposal/suitcase_94326_placement_overlay_PROPOSAL.png",
+      "size_bytes": 941605,
+      "sha256": "16122db20c22ca55257480c7a7fbf8602733306e8d013d1a4c447ebd70f7ca84"
+    },
+    {
+      "path": "scripts/project_config.py",
+      "size_bytes": 1970,
+      "sha256": "56eb07ec34f5c776ee20c39cf2353036c4e452906ee98b3421c6f95931302cd6"
+    },
+    {
+      "path": "scripts/startup_preflight.py",
+      "size_bytes": 1950,
+      "sha256": "424ca412c8441bf97e44ea40775b522e6cc9f4ce2cd4646855aec1a69e43dcb3"
+    }
+  ]
+}
