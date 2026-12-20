@@ -1,0 +1,1 @@
+Annotated YOLO segmentation images.
