@@ -35,8 +35,7 @@ According to the project documentation, each object was generated individually w
 
 ## Files
 
-- `image_generation_prompts.xlsx` \- sheet " Prompts" (one row per object, seven columns) and sheet "Method and Notes".  
-- `evidence_crops_contact_sheet.jpg` \- a 3 x 3 contact sheet with, for each of the nine COCO IDs, the same magnified crop of the original image (left) and of the modified image (right). It shows the region that differs between the two images and is the visual evidence used for the reconstruction. The crops are cut from the project's original and modified images, and they also contain parts of the original photographs around the objects. The sheet must be included together with the workbook in the submitted materials.  
-- `README_prompts.md` \- this file.
+- `image_generation_prompts.xlsx` \- sheet " Prompts" (one row per object, five columns) and sheet "Method and Notes".  
+- `evidence_crops_contact_sheet.jpg` \- a 3 x 3 contact sheet with, for each of the nine COCO IDs, the same magnified crop of the original image (left) and of the modified image (right). It shows the region that differs between the two images and is the visual evidence used for the reconstruction. The crops are cut from the project's original and modified images, and they also contain parts of the original photographs around the objects. 
 
 &nbsp;
