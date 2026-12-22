@@ -22,7 +22,6 @@ The composition workflow included:
 - Artificial shadow generation.
 - Image composition using Python.
 
-The exact image-generation model version, seed, and original prompts were not retained.
 
 ## Object Segmentation
 
